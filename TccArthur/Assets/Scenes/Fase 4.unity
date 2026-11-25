@@ -1079,7 +1079,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a2a91c7e38104ff498cea3893034f58b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  player: {fileID: 0}
+  player: {fileID: 1130776523}
   patrolSpeed: 1.5
   chaseSpeed: 2
   leftLimit: 7
@@ -2603,7 +2603,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a2a91c7e38104ff498cea3893034f58b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  player: {fileID: 0}
+  player: {fileID: 1130776523}
   patrolSpeed: 1.5
   chaseSpeed: 2
   leftLimit: 7
@@ -4594,7 +4594,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a2a91c7e38104ff498cea3893034f58b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  player: {fileID: 0}
+  player: {fileID: 1130776523}
   patrolSpeed: 1.5
   chaseSpeed: 2
   leftLimit: 7
@@ -16856,7 +16856,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a2a91c7e38104ff498cea3893034f58b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  player: {fileID: 0}
+  player: {fileID: 1130776523}
   patrolSpeed: 1.5
   chaseSpeed: 2
   leftLimit: 7
@@ -23970,7 +23970,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a2a91c7e38104ff498cea3893034f58b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  player: {fileID: 0}
+  player: {fileID: 1130776523}
   patrolSpeed: 1.5
   chaseSpeed: 2
   leftLimit: 7
@@ -26730,7 +26730,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1805397630921861306, guid: 697ed020d1d80134d8b8717c2b571666, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -92.75005
+      value: -93.38
       objectReference: {fileID: 0}
     - target: {fileID: 1805397630921861306, guid: 697ed020d1d80134d8b8717c2b571666, type: 3}
       propertyPath: m_LocalPosition.y
@@ -29993,7 +29993,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a2a91c7e38104ff498cea3893034f58b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  player: {fileID: 0}
+  player: {fileID: 1130776523}
   patrolSpeed: 1.5
   chaseSpeed: 2
   leftLimit: 7
@@ -35781,7 +35781,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a2a91c7e38104ff498cea3893034f58b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  player: {fileID: 0}
+  player: {fileID: 1130776523}
   patrolSpeed: 1.5
   chaseSpeed: 2
   leftLimit: 7
@@ -41026,7 +41026,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a2a91c7e38104ff498cea3893034f58b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  player: {fileID: 0}
+  player: {fileID: 1130776523}
   patrolSpeed: 1.5
   chaseSpeed: 2
   leftLimit: 7
@@ -43653,7 +43653,7 @@ GameObject:
   - component: {fileID: 1997313184}
   - component: {fileID: 1997313183}
   m_Layer: 0
-  m_Name: Main Camera (2)
+  m_Name: Main Camera
   m_TagString: MainCamera
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -43672,7 +43672,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   target: {fileID: 1130776523}
-  offsetX: 0
+  offsetX: 1.5
   smoothSpeed: 5
   followY: 0
   fixedY: -0.05
@@ -43765,7 +43765,7 @@ Camera:
   far clip plane: 1000
   field of view: 34
   orthographic: 1
-  orthographic size: 5
+  orthographic size: 5.5
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -44426,7 +44426,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a2a91c7e38104ff498cea3893034f58b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  player: {fileID: 0}
+  player: {fileID: 1130776523}
   patrolSpeed: 1.5
   chaseSpeed: 2
   leftLimit: 7
